@@ -202,7 +202,7 @@ This work presents a method for designing a protein sequence that is predicted t
 
 **Learning inverse folding from millions of predicted structures** [[code](https://github.com/facebookresearch/esm#invf)][[preprint](https://www.biorxiv.org/content/10.1101/2022.04.10.487779v2)]
 
-Like ProteinMPNN, this is an inverse folding method that attempts to go from a structure (protein backbone atom coordinates) to a sequence. While ProteinMPNN was trained on experimentally determined strutures, this method, called ESM-IF, uses 12 million structures predicted by AlphaFold as its training material.
+Like ProteinMPNN, this is an inverse folding method that attempts to go from a structure (protein backbone atom coordinates) to a sequence. While ProteinMPNN was trained on experimentally determined structures, this method, called ESM-IF, uses 12 million structures predicted by AlphaFold as its training material.
 
 ### Function prediction <a name='protein_biology_function_prediction'></a>
 
@@ -332,7 +332,7 @@ This is also about learning and predicting binding specificities of proteins to 
 
 **Convolutional Neural Network Architectures for Predicting DNA-Protein Binding** [[code](http://cnn.csail.mit.edu/)][[paper](http://bioinformatics.oxfordjournals.org/content/32/12/i121.full)]
 
-This work describes a systematic exploration of convolutional neural network (CNN) architectures for DNA-protein binding. It concludes that the convolutional kernels are very important for the success of the networks on motif-based tasks. Interestingly, the authors have provided a Dockerized implementation of DeepBind from the Frey lab (see above) and also provide EC2-laucher scripts and code for comparing different GPU enabled models programmed in Caffe.
+This work describes a systematic exploration of convolutional neural network (CNN) architectures for DNA-protein binding. It concludes that the convolutional kernels are very important for the success of the networks on motif-based tasks. Interestingly, the authors have provided a Dockerized implementation of DeepBind from the Frey lab (see above) and also provide EC2-launcher scripts and code for comparing different GPU enabled models programmed in Caffe.
 
 **PEDLA: predicting enhancers with a deep learning-based algorithmic framework** [[code](https://github.com/wenjiegroup/PEDLA)][[paper](http://biorxiv.org/content/early/2016/01/07/036129)]
 
