@@ -494,6 +494,11 @@ Explores the use of generative adversarial networks (GAN) in generating new mole
 In September 2019, Deep Genomics announced that its deep learning-based platform had identified a therapeutic target and a corresponding drug candidate. The details of the disease-causing mechanism targeted by the proposed candidate molecule are in the preprint link above. 
 
 
+**ParetoMol: a free web application for multi-objective Pareto analysis of molecular safety and pharmacokinetics** [[github](https://github.com/IlkhamFY/paretomol)][[web app](https://paretomol.com)][[paper](https://doi.org/10.1039/d6dd00366d)]
+
+A browser-based application for multi-objective Pareto frontier analysis of drug-like molecules, using RDKit.js for client-side cheminformatics and offering ADMET predictions for safety and pharmacokinetic endpoints. Published in RSC Digital Discovery 2026.
+
+
 ## Biomarker discovery <a name="biomarker"></a>
 
 **Deep biomarkers of human aging** [[online predictor](http://www.aging.ai/)][[paper](https://www.ncbi.nlm.nih.gov/pubmed/27191382)]
